@@ -53,11 +53,17 @@ export const PLACES: Record<string, Coordinates> = {
   "https://maps.app.goo.gl/zewbjjW6Lu2Fc8Tz6": [36.05659, 136.35688], // Daihonzan Eiheiji
   [mapsSearch("ヨーロッパ軒 総本店 福井市順化1-7-4")]: [36.06407, 136.21478],
 
-  // Tendo, Ginzan Onsen and Zao
+  // Tendo, Ginzan Onsen and Zao, and the Yokohama dinners around them
   [mapsSearch("天童温泉 栄屋ホテル")]: [38.35709, 140.38779],
   [mapsSearch("天童温泉トラベラーズラウンジ 天童市鎌田本町2-5-43")]: [38.35836, 140.38178],
   [mapsSearch("銀山温泉")]: [38.56937, 140.53153],
   [mapsSearch("蔵王ライザワールド")]: [38.12401, 140.41138],
+  // Approximate: the buildings, not the restaurants inside them
+  "https://goo.gl/maps/Zbu4NZ1KsVTVJHZy6": [35.46872, 139.62534], // Hama Ikkan, Yokohama Bay Quarter
+  [mapsSearch("人形町今半 横浜髙島屋店")]: [35.46597, 139.62160],
+  [mapsSearch("北海道 横浜天理ビル店")]: [35.46640, 139.61975], // Yokohama Tenri Building
+  "https://maps.app.goo.gl/B6LbuVoXQB3UpVkU7": [35.44356, 139.64621], // Futairou, Yokohama Chinatown
+  [mapsSearch("米沢牛登起波 山形店")]: [38.24905, 140.33010], // by Yamagata Station East Exit
 
   // Kuala Lumpur
   [mapsSearch("KLIA Terminal 2")]: [2.74285, 101.68642],

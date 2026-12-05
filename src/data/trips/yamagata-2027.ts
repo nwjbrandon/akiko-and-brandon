@@ -6,8 +6,20 @@ import { CHECK_OUT, DINNER, LUNCH, MEET_AT_DOUTOR, SIGHTSEEING, mapsSearch } fro
 // - The trains on 2/20 (Tsubasa 131) and 2/21 (Tsubasa 156) are from Yahoo!
 //   Transit in November 2026, not booked yet. Worth checking that the times
 //   still hold when booking.
-// - Lunch and the afternoon's sightseeing in Tendo on 2/20 have no place yet,
-//   nor do the dinners on 2/19 and 2/22–24.
+// - Lunch on 2/20 is at Yonezawa Gyu Tokiwa by Yamagata Station, so we leave
+//   Tsubasa 131 at Yamagata (11:46, per the JR East timetable) and go on to
+//   Tendo after. The 13:30 train to Tendo is a placeholder: pick a real one
+//   (Ou Line local, or the next Tsubasa at 9 min). Tokiwa takes reservations;
+//   lunch courses from ¥6,600. Bags come with us to lunch.
+// - The afternoon's sightseeing in Tendo on 2/20 has no place yet.
+// - Dinner on 2/19 is at Hama Ikkan, Yokohama Bay Quarter 5F: open daily
+//   11:00–22:00, last order 21:00. Tel 045-620-5885.
+// - Dinner on 2/23 is at Hokkaido, Yokohama Tenri Building 25F (a Hokkaido
+//   izakaya): dinner from 16:00, last order 22:30. Set menus with
+//   all-you-can-drink are on the Tabelog party page. Tel 045-312-0642.
+// - Dinner on 2/24 is at Ningyocho Imahan, Yokohama Takashimaya: weekday
+//   dinner from 17:00, last order 21:00. Book on TableCheck
+//   (tablecheck.com/shops/imahanyokohama/reserve) or call 045-317-4340.
 // - Ask the hotel to keep the luggage on 2/21 while we are on the Zao tour.
 // - Ginzan Onsen Magical Night Tour: check-in opens at 15:30, and the lounge is
 //   closed before then. Book by 18:00 the day before. Adults ¥18,000. Free to
@@ -53,18 +65,31 @@ export const YAMAGATA_2027: PlannedTrip = {
       cityId: "yokohama",
       title: { en: "Dinner, the night before", ja: "出発前夜のディナー" },
       summary: {
-        en: "The evening before we head north: dinner together in Yokohama at 19:00.",
-        ja: "北へ向かう前の晩は、横浜で19時からふたりで夕食。",
+        en: "The evening before we head north: conveyor-belt sushi at 19:00 at Hama Ikkan, in Yokohama Bay Quarter.",
+        ja: "北へ向かう前の晩は、19時から横浜ベイクォーターの濱一貫で回転寿司。",
       },
-      blocks: [{ start: "19:00", end: null, type: "meal", title: DINNER }],
+      blocks: [
+        {
+          start: "19:00",
+          end: null,
+          type: "meal",
+          title: DINNER,
+          location: {
+            en: "Hama Ikkan, Yokohama Bay Quarter 5F",
+            ja: "濱一貫 横浜ベイクォーター 5階",
+          },
+          link: "https://www.hama-ikkan.com/",
+          map: "https://goo.gl/maps/Zbu4NZ1KsVTVJHZy6",
+        },
+      ],
     },
     {
       date: "2027-02-20",
       cityId: "tendo",
       title: { en: "Ginzan Onsen by lamplight", ja: "灯りの銀山温泉" },
       summary: {
-        en: "North by shinkansen to Tendo, an afternoon around the town, then a guided evening at Ginzan Onsen, with its old wooden inns lit up in the snow.",
-        ja: "新幹線で北へ、天童へ。午後は街を歩き、夕方からはガイドと一緒に銀山温泉へ。雪のなか灯りがともる木造旅館の街並みを歩きます。",
+        en: "North by shinkansen, with a Yonezawa beef lunch in Yamagata on the way to Tendo, a little time around the town, then a guided evening at Ginzan Onsen, with its old wooden inns lit up in the snow.",
+        ja: "新幹線で北へ。山形で米沢牛のランチを楽しんでから天童へ向かい、少し街を歩いたら、夕方からはガイドと一緒に銀山温泉へ。雪のなか灯りがともる木造旅館の街並みを歩きます。",
       },
       blocks: [
         {
@@ -75,19 +100,41 @@ export const YAMAGATA_2027: PlannedTrip = {
         },
         {
           start: "08:40",
-          end: "11:57",
+          end: "11:46",
           type: "commute",
           hop: true,
-          title: { en: "Yokohama Station → Tendo Station", ja: "横浜駅 → 天童駅" },
+          title: { en: "Yokohama Station → Yamagata Station", ja: "横浜駅 → 山形駅" },
           note: {
-            en: "Yokohama Station 08:40 → Tokyo Station 09:10 (JR Ueno-Tokyo Line) → Tendo Station 11:57 (Yamagata Shinkansen Tsubasa 131, leaves Tokyo 09:24)",
-            ja: "横浜駅 8:40 → 東京駅 9:10（JR上野東京ライン）→ 天童駅 11:57（山形新幹線つばさ131号、東京9:24発）",
+            en: "Yokohama Station 08:40 → Tokyo Station 09:10 (JR Ueno-Tokyo Line) → Yamagata Station 11:46 (Yamagata Shinkansen Tsubasa 131, leaves Tokyo 09:24)",
+            ja: "横浜駅 8:40 → 東京駅 9:10（JR上野東京ライン）→ 山形駅 11:46（山形新幹線つばさ131号、東京9:24発）",
           },
           map: "https://maps.app.goo.gl/q35b4siKnwfEcWe89",
         },
         {
-          start: "11:57",
-          end: "12:30",
+          start: "11:46",
+          end: "13:30",
+          type: "meal",
+          title: LUNCH,
+          location: {
+            en: "Yonezawa Gyu Tokiwa, Yamagata",
+            ja: "米沢牛登起波 山形店",
+          },
+          link: "https://tabelog.com/en/yamagata/A0601/A060101/6011550/",
+          map: mapsSearch("米沢牛登起波 山形店"),
+        },
+        {
+          start: "13:30",
+          end: "13:50",
+          type: "commute",
+          title: { en: "Yamagata Station → Tendo Station", ja: "山形駅 → 天童駅" },
+          note: {
+            en: "JR Ou Line local, about 20 min, or the next Tsubasa, 9 min. Time not checked yet.",
+            ja: "JR奥羽本線の普通列車で約20分、または次のつばさで9分。時刻は未確認。",
+          },
+        },
+        {
+          start: "13:50",
+          end: "14:20",
           type: "logistics",
           title: {
             en: "Leave luggage at hotel",
@@ -98,13 +145,7 @@ export const YAMAGATA_2027: PlannedTrip = {
           link: SAKAEYA_LINK,
         },
         {
-          start: "12:30",
-          end: "13:30",
-          type: "meal",
-          title: LUNCH,
-        },
-        {
-          start: "13:30",
+          start: "14:20",
           end: "15:30",
           type: "activity",
           title: SIGHTSEEING,
@@ -178,7 +219,7 @@ export const YAMAGATA_2027: PlannedTrip = {
       blocks: [
         {
           start: "07:20",
-          end: "07:35",
+          end: "07:50",
           type: "lodging",
           title: CHECK_OUT,
           location: SAKAEYA,
@@ -187,7 +228,7 @@ export const YAMAGATA_2027: PlannedTrip = {
         },
         {
           start: "07:50",
-          end: "09:00",
+          end: "09:15",
           type: "commute",
           by: "bus",
           hop: true,
@@ -203,7 +244,7 @@ export const YAMAGATA_2027: PlannedTrip = {
         },
         {
           start: "09:15",
-          end: "14:00",
+          end: "14:15",
           type: "activity",
           title: {
             en: "Great Icefall Expedition snow trek",
@@ -238,7 +279,7 @@ export const YAMAGATA_2027: PlannedTrip = {
         },
         {
           start: "16:30",
-          end: "17:20",
+          end: "17:49",
           type: "logistics",
           title: { en: "Pick up luggage", ja: "荷物を受け取る" },
           location: SAKAEYA,
@@ -263,30 +304,68 @@ export const YAMAGATA_2027: PlannedTrip = {
       cityId: "yokohama",
       title: { en: "Dinner, back home", ja: "帰ってからのディナー" },
       summary: {
-        en: "Back in Yokohama: dinner together at 19:00.",
-        ja: "横浜に戻って、19時からふたりで夕食。",
+        en: "Back in Yokohama: dinner together at 19:00 at Futairou in Chinatown.",
+        ja: "横浜に戻って、19時から中華街の富泰楼本店でふたりで夕食。",
       },
-      blocks: [{ start: "19:00", end: null, type: "meal", title: DINNER }],
+      blocks: [
+        {
+          start: "19:00",
+          end: null,
+          type: "meal",
+          title: DINNER,
+          location: {
+            en: "Futairou Main Store, Yokohama Chinatown",
+            ja: "横浜中華街 富泰楼本店",
+          },
+          map: "https://maps.app.goo.gl/B6LbuVoXQB3UpVkU7",
+        },
+      ],
     },
     {
       date: "2027-02-23",
       cityId: "yokohama",
       title: { en: "Another dinner", ja: "もうひとつのディナー" },
       summary: {
-        en: "Another evening in Yokohama: dinner at 19:00.",
-        ja: "横浜でもうひと晩。19時から夕食。",
+        en: "Another evening in Yokohama: Hokkaido seafood and hot pot at 19:00, on the 25th floor of the Tenri Building.",
+        ja: "横浜でもうひと晩。19時から天理ビル25階で、北海道の海の幸と鍋を。",
       },
-      blocks: [{ start: "19:00", end: null, type: "meal", title: DINNER }],
+      blocks: [
+        {
+          start: "19:00",
+          end: null,
+          type: "meal",
+          title: DINNER,
+          location: {
+            en: "Hokkaido, Yokohama Tenri Building 25F",
+            ja: "北の味紀行と地酒 北海道 横浜天理ビル店 25階",
+          },
+          link: "https://tabelog.com/en/kanagawa/A1401/A140101/14022383/party/",
+          map: mapsSearch("北海道 横浜天理ビル店"),
+        },
+      ],
     },
     {
       date: "2027-02-24",
       cityId: "yokohama",
       title: { en: "One more dinner", ja: "最後のディナー" },
       summary: {
-        en: "The last evening of the trip: dinner at 19:00 in Yokohama.",
-        ja: "旅の最後の夜は、横浜で19時から夕食。",
+        en: "The last evening of the trip: sukiyaki at 19:00 at Ningyocho Imahan, on the 8th floor of Yokohama Takashimaya.",
+        ja: "旅の最後の夜は、19時から横浜髙島屋8階の人形町今半ですき焼き。",
       },
-      blocks: [{ start: "19:00", end: null, type: "meal", title: DINNER }],
+      blocks: [
+        {
+          start: "19:00",
+          end: null,
+          type: "meal",
+          title: DINNER,
+          location: {
+            en: "Ningyocho Imahan, Yokohama Takashimaya 8F",
+            ja: "人形町今半 横浜髙島屋店 8階",
+          },
+          link: "https://restaurant.imahan.com/yokohama-takashimaya/",
+          map: mapsSearch("人形町今半 横浜髙島屋店"),
+        },
+      ],
     },
   ],
 }
