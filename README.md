@@ -13,6 +13,8 @@ Itineraries for our trips, day by day:
   Universal Studios, the Night Safari and Marina Bay in Singapore.
 - **Yamagata, for Two**, 19–24 February 2027: a night tour of Ginzan Onsen from
   Tendo, a snowshoe trek to the frozen falls at Zao, and dinners in Yokohama.
+- **Iwate, for Two**, 20–26 May 2027: still to plan.
+- **Hong Kong & Macau, for Two**, 11–16 August 2027: still to plan.
 
 Built with React 19, TypeScript, Vite and Tailwind CSS v4.
 
@@ -86,6 +88,9 @@ order; the first and last days are the trip's dates.
   planned in October 2026 around the flights, hotels and train already booked.
   Opening hours, prices and routes were checked then; the comment at the top of
   the file lists what to re-check the week before.
+- [`iwate-2027.ts`](src/data/trips/iwate-2027.ts) and
+  [`hong-kong-macau-2027.ts`](src/data/trips/hong-kong-macau-2027.ts): dates and
+  places only, with the days still to plan.
 
 Each day has a `summary`, a `cityId` (the place in
 [`src/data/cities.ts`](src/data/cities.ts) its weather forecast comes from, and

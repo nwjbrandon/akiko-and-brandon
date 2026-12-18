@@ -75,6 +75,13 @@ export const CITIES: Record<string, City> = {
     lon: 140.39,
     timeZone: "Asia/Tokyo",
   },
+  iwate: {
+    id: "iwate",
+    name: { en: "Iwate", ja: "岩手" },
+    lat: 39.7036,
+    lon: 141.1527,
+    timeZone: "Asia/Tokyo",
+  },
   "kuala-lumpur": {
     id: "kuala-lumpur",
     name: { en: "Kuala Lumpur", ja: "クアラルンプール" },
@@ -95,6 +102,20 @@ export const CITIES: Record<string, City> = {
     lat: 1.2903,
     lon: 103.8519,
     timeZone: "Asia/Singapore",
+  },
+  "hong-kong": {
+    id: "hong-kong",
+    name: { en: "Hong Kong", ja: "香港" },
+    lat: 22.2819,
+    lon: 114.1582,
+    timeZone: "Asia/Hong_Kong",
+  },
+  macau: {
+    id: "macau",
+    name: { en: "Macau", ja: "マカオ" },
+    lat: 22.1987,
+    lon: 113.5439,
+    timeZone: "Asia/Macau",
   },
 }
 
