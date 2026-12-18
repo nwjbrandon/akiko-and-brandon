@@ -21,9 +21,12 @@ import { CHECK_OUT, DINNER, LUNCH, MEET_AT_DOUTOR, SIGHTSEEING, mapsSearch } fro
 //   dinner from 17:00, last order 21:00. Book on TableCheck
 //   (tablecheck.com/shops/imahanyokohama/reserve) or call 045-317-4340.
 // - Ask the hotel to keep the luggage on 2/21 while we are on the Zao tour.
-// - Ginzan Onsen Magical Night Tour: check-in opens at 15:30, and the lounge is
-//   closed before then. Book by 18:00 the day before. Adults ¥18,000. Free to
-//   cancel until 17:00 two days before.
+// - Ginzan Onsen night tour (天童温泉から行く、冬の銀山温泉ナイトツアー, the
+//   Japanese tour, not the English-guided one): reception from 15:00 at the
+//   lounge, briefing 15:15 (in Japanese), bus 15:25. Free time in Ginzan
+//   16:40–18:00, back at Azumaso 19:10. No guide. Adults ¥9,800, by card when
+//   booking. Book by 18:00 the day before; runs only with 2 or more. Free to
+//   cancel until 17:00 two days before, then 50% until 17:00 the day before.
 // - Great Icefall Expedition: book by 17:00 four days before. The page gives two
 //   adult prices, ¥23,800 and ¥26,000. It needs some winter trekking
 //   experience. Bring ski wear good for below -10°C, high-cut waterproof winter
@@ -43,7 +46,7 @@ const LOUNGE_MAP = mapsSearch("天童温泉トラベラーズラウンジ 天童
 
 const GINZAN_ONSEN = { en: "Ginzan Onsen", ja: "銀山温泉" }
 const GINZAN_ONSEN_MAP = mapsSearch("銀山温泉")
-const GINZAN_TOUR_LINK = "https://www.tendodays.com/en/tour/twilight-ginzantour/"
+const GINZAN_TOUR_LINK = "https://www.tendodays.com/tour/ginzan-twilighttrip/"
 
 const LIZA_WORLD ={ en: "Zao Liza World", ja: "蔵王ライザワールド" }
 const LIZA_WORLD_MAP = mapsSearch("蔵王ライザワールド")
@@ -63,10 +66,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-19",
       cityId: "yokohama",
-      title: { en: "Dinner, the night before", ja: "出発前夜のディナー" },
+      title: { en: "Sushi before we head north", ja: "北へ発つ前にお寿司" },
       summary: {
-        en: "The evening before we head north: conveyor-belt sushi at 19:00 at Hama Ikkan, in Yokohama Bay Quarter.",
-        ja: "北へ向かう前の晩は、19時から横浜ベイクォーターの濱一貫で回転寿司。",
+        en: "An easy start the night before we leave: conveyor-belt sushi at Hama Ikkan in Yokohama Bay Quarter at 19:00, then an early night for the morning train.",
+        ja: "出発前夜はゆるやかに。19時から横浜ベイクォーターの濱一貫で回転寿司を食べて、朝の電車に備えて早めに休みます。",
       },
       blocks: [
         {
@@ -86,10 +89,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-20",
       cityId: "tendo",
-      title: { en: "Ginzan Onsen by lamplight", ja: "灯りの銀山温泉" },
+      title: { en: "Yonezawa beef, then Ginzan by lamplight", ja: "米沢牛と灯りの銀山温泉" },
       summary: {
-        en: "North by shinkansen, with a Yonezawa beef lunch in Yamagata on the way to Tendo, a little time around the town, then a guided evening at Ginzan Onsen, with its old wooden inns lit up in the snow.",
-        ja: "新幹線で北へ。山形で米沢牛のランチを楽しんでから天童へ向かい、少し街を歩いたら、夕方からはガイドと一緒に銀山温泉へ。雪のなか灯りがともる木造旅館の街並みを歩きます。",
+        en: "The shinkansen north to a Yonezawa beef lunch in Yamagata, then on to Tendo. At dusk, a tour bus to Ginzan Onsen, where gas lamps light up the old wooden inns along the snowy river.",
+        ja: "新幹線で北へ向かい、山形で米沢牛のランチを食べてから天童へ。夕方はツアーのバスで銀山温泉へ行き、雪の川沿いに並ぶ木造旅館にガス灯がともるのを見に行きます。",
       },
       blocks: [
         {
@@ -146,14 +149,14 @@ export const YAMAGATA_2027: PlannedTrip = {
         },
         {
           start: "14:20",
-          end: "15:30",
+          end: "15:00",
           type: "activity",
           title: SIGHTSEEING,
           location: { en: "Tendo", ja: "天童" },
         },
         {
-          start: "15:30",
-          end: "15:50",
+          start: "15:00",
+          end: "15:25",
           type: "logistics",
           title: { en: "Tour check-in", ja: "ツアー受付" },
           location: LOUNGE,
@@ -161,8 +164,8 @@ export const YAMAGATA_2027: PlannedTrip = {
           link: GINZAN_TOUR_LINK,
         },
         {
-          start: "15:50",
-          end: "17:00",
+          start: "15:25",
+          end: "16:30",
           type: "commute",
           by: "bus",
           title: {
@@ -175,8 +178,8 @@ export const YAMAGATA_2027: PlannedTrip = {
           },
         },
         {
-          start: "17:00",
-          end: "18:20",
+          start: "16:30",
+          end: "18:00",
           type: "activity",
           title: SIGHTSEEING,
           location: GINZAN_ONSEN,
@@ -184,8 +187,8 @@ export const YAMAGATA_2027: PlannedTrip = {
           link: GINZAN_TOUR_LINK,
         },
         {
-          start: "18:20",
-          end: "19:20",
+          start: "18:00",
+          end: "19:10",
           type: "commute",
           by: "bus",
           title: {
@@ -198,7 +201,7 @@ export const YAMAGATA_2027: PlannedTrip = {
           },
         },
         {
-          start: "19:20",
+          start: "19:10",
           end: null,
           type: "lodging",
           title: { en: "Back to the hotel", ja: "ホテルへ戻る" },
@@ -211,10 +214,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-21",
       cityId: "zao",
-      title: { en: "The great icefall", ja: "蔵王の大氷瀑" },
+      title: { en: "Snowshoes to Zao's great icefall", ja: "スノーシューで蔵王の大氷瀑へ" },
       summary: {
-        en: "A day on snowshoes in the mountains at Zao, out to a frozen waterfall, then an onsen to warm up before the shinkansen home.",
-        ja: "蔵王の雪山をスノーシューで歩き、凍った大滝へ。温泉で温まってから、新幹線で帰ります。",
+        en: "A guided snowshoe trek through the snowy forest at Zao to a waterfall frozen solid, with lunch on the trail. An onsen to thaw out after, then the evening shinkansen home.",
+        ja: "ガイドと一緒に蔵王の雪の森をスノーシューで歩き、凍りついた大滝へ。お昼は山の中で。温泉で体を温めてから、夜の新幹線で横浜へ帰ります。",
       },
       blocks: [
         {
@@ -302,10 +305,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-22",
       cityId: "yokohama",
-      title: { en: "Dinner, back home", ja: "帰ってからのディナー" },
+      title: { en: "Chinese in Chinatown", ja: "中華街で中華" },
       summary: {
-        en: "Back in Yokohama: dinner together at 19:00 at Futairou in Chinatown.",
-        ja: "横浜に戻って、19時から中華街の富泰楼本店でふたりで夕食。",
+        en: "Back in Yokohama after the snow: dinner for two at Futairou's main store in Chinatown at 19:00.",
+        ja: "雪国から横浜に戻って、19時から中華街の富泰楼本店でふたりで夕食。",
       },
       blocks: [
         {
@@ -324,10 +327,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-23",
       cityId: "yokohama",
-      title: { en: "Another dinner", ja: "もうひとつのディナー" },
+      title: { en: "Hokkaido seafood, 25 floors up", ja: "25階で北海道の味" },
       summary: {
-        en: "Another evening in Yokohama: Hokkaido seafood and hot pot at 19:00, on the 25th floor of the Tenri Building.",
-        ja: "横浜でもうひと晩。19時から天理ビル25階で、北海道の海の幸と鍋を。",
+        en: "Hokkaido seafood and hot pot at 19:00 at Hokkaido, an izakaya on the 25th floor of the Tenri Building.",
+        ja: "19時から天理ビル25階の居酒屋「北海道」で、北海道の海の幸と鍋を。",
       },
       blocks: [
         {
@@ -347,10 +350,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-24",
       cityId: "yokohama",
-      title: { en: "One more dinner", ja: "最後のディナー" },
+      title: { en: "Sukiyaki to finish", ja: "締めくくりはすき焼き" },
       summary: {
-        en: "The last evening of the trip: sukiyaki at 19:00 at Ningyocho Imahan, on the 8th floor of Yokohama Takashimaya.",
-        ja: "旅の最後の夜は、19時から横浜髙島屋8階の人形町今半ですき焼き。",
+        en: "The last evening of the trip, and a treat to end on: sukiyaki at Ningyocho Imahan, on the 8th floor of Yokohama Takashimaya, at 19:00.",
+        ja: "旅の最後の夜は、ごほうびのすき焼き。19時から横浜髙島屋8階の人形町今半で。",
       },
       blocks: [
         {
