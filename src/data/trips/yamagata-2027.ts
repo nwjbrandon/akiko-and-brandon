@@ -55,18 +55,18 @@ export const YAMAGATA_2027: PlannedTrip = {
   id: "yamagata-2027",
   title: { en: "Yamagata, for Two", ja: "ふたりの山形" },
   subtitle: {
-    en: "Ginzan Onsen by night and Zao's frozen falls, with dinners in Yokohama",
-    ja: "夜の銀山温泉と蔵王の大氷瀑、そして横浜でのディナー",
+    en: "Two snowy days at Ginzan Onsen and Zao's great icefall, with dinners in Yokohama before and after",
+    ja: "銀山温泉と蔵王の大氷瀑をめぐる雪の二日間と、その前後の横浜ディナー",
   },
   scene: "plain",
   days: [
     {
       date: "2027-02-19",
       cityId: "yokohama",
-      title: { en: "Dinner, the night before", ja: "出発前夜のディナー" },
+      title: { en: "Sushi the night before we leave", ja: "出発前夜のお寿司" },
       summary: {
-        en: "The evening before we head north: conveyor-belt sushi at 19:00 at Hama Ikkan, in Yokohama Bay Quarter.",
-        ja: "北へ向かう前の晩は、19時から横浜ベイクォーターの濱一貫で回転寿司。",
+        en: "The night before we leave, it's conveyor-belt sushi at Hama Ikkan in Yokohama Bay Quarter. We pick out our favourites and look forward to the snow country trip that starts in the morning.",
+        ja: "出発前夜は、横浜ベイクォーターの濱一貫で回転寿司。好きなネタを選びながら、翌朝からの雪国の旅を楽しみに過ごします。",
       },
       blocks: [
         {
@@ -86,10 +86,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-20",
       cityId: "tendo",
-      title: { en: "Ginzan Onsen by lamplight", ja: "灯りの銀山温泉" },
+      title: { en: "Ginzan Onsen in snow and lamplight", ja: "雪と灯りの銀山温泉" },
       summary: {
-        en: "North by shinkansen, with a Yonezawa beef lunch in Yamagata on the way to Tendo, a little time around the town, then a guided evening at Ginzan Onsen, with its old wooden inns lit up in the snow.",
-        ja: "新幹線で北へ。山形で米沢牛のランチを楽しんでから天童へ向かい、少し街を歩いたら、夕方からはガイドと一緒に銀山温泉へ。雪のなか灯りがともる木造旅館の街並みを歩きます。",
+        en: "We take the shinkansen north and have Yonezawa beef for lunch in Yamagata. After a short walk around Tendo, we join an evening tour to Ginzan Onsen, and stroll together past old wooden inns lit up in the snow.",
+        ja: "新幹線で北へ向かい、お昼は山形で米沢牛を。天童の街を少し歩いたら、夕方からはツアーで銀山温泉へ。雪のなか、灯りがともる木造旅館の街並みをふたりで歩きます。",
       },
       blocks: [
         {
@@ -211,10 +211,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-21",
       cityId: "zao",
-      title: { en: "The great icefall", ja: "蔵王の大氷瀑" },
+      title: { en: "On snowshoes to Zao's great icefall", ja: "スノーシューで蔵王の大氷瀑へ" },
       summary: {
-        en: "A day on snowshoes in the mountains at Zao, out to a frozen waterfall, then an onsen to warm up before the shinkansen home.",
-        ja: "蔵王の雪山をスノーシューで歩き、凍った大滝へ。温泉で温まってから、新幹線で帰ります。",
+        en: "We cross the snowy mountains of Zao on snowshoes, heading for a great waterfall frozen solid. Once we've warmed up in an onsen, we take the evening shinkansen back to Yokohama.",
+        ja: "蔵王の雪山をスノーシューで歩き、凍りついた大滝を目指します。冷えた体を温泉で温めたら、夕方の新幹線で横浜へ。",
       },
       blocks: [
         {
@@ -302,10 +302,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-22",
       cityId: "yokohama",
-      title: { en: "Dinner, back home", ja: "帰ってからのディナー" },
+      title: { en: "Dinner for two in Chinatown", ja: "中華街でふたりの夕食" },
       summary: {
-        en: "Back in Yokohama: dinner together at 19:00 at Futairou in Chinatown.",
-        ja: "横浜に戻って、19時から中華街の富泰楼本店でふたりで夕食。",
+        en: "The day after we get back from the snow, we head to Yokohama Chinatown. We take our time over Chinese food at Futairou's main store and talk about the trip.",
+        ja: "雪国から戻った翌日は、横浜中華街へ。富泰楼本店で、旅の話をしながらゆっくり中華を味わいます。",
       },
       blocks: [
         {
@@ -324,10 +324,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-23",
       cityId: "yokohama",
-      title: { en: "Another dinner", ja: "もうひとつのディナー" },
+      title: { en: "A taste of Hokkaido on the 25th floor", ja: "25階で味わう北海道" },
       summary: {
-        en: "Another evening in Yokohama: Hokkaido seafood and hot pot at 19:00, on the 25th floor of the Tenri Building.",
-        ja: "横浜でもうひと晩。19時から天理ビル25階で、北海道の海の幸と鍋を。",
+        en: "Dinner is at Hokkaido, an izakaya on the 25th floor of the Yokohama Tenri Building. We share seafood and hot pot, and enjoy the flavours of the north without leaving Yokohama.",
+        ja: "夕食は、横浜天理ビル25階の居酒屋「北海道」で。海の幸と鍋を囲んで、横浜にいながら北の味を楽しみます。",
       },
       blocks: [
         {
@@ -347,10 +347,10 @@ export const YAMAGATA_2027: PlannedTrip = {
     {
       date: "2027-02-24",
       cityId: "yokohama",
-      title: { en: "One more dinner", ja: "最後のディナー" },
+      title: { en: "Sukiyaki to round off the trip", ja: "旅の締めくくりはすき焼き" },
       summary: {
-        en: "The last evening of the trip: sukiyaki at 19:00 at Ningyocho Imahan, on the 8th floor of Yokohama Takashimaya.",
-        ja: "旅の最後の夜は、19時から横浜髙島屋8階の人形町今半ですき焼き。",
+        en: "On the last night of the trip, we go to Ningyocho Imahan on the 8th floor of Yokohama Takashimaya. We round off our six days with a leisurely sukiyaki dinner.",
+        ja: "旅の最後の夜は、横浜髙島屋8階の人形町今半へ。すき焼きをゆっくり味わって、六日間を締めくくります。",
       },
       blocks: [
         {
