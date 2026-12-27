@@ -40,7 +40,7 @@ export const MATSUMOTO_2026: PlannedTrip = {
   id: "matsumoto-2026",
   title: { en: "Matsumoto, for Two", ja: "ふたりの松本" },
   subtitle: {
-    en: "A day at DisneySea, then the mountains: Matsumoto Castle, fireworks over Lake Suwa and a morning in Kamikochi",
+    en: "A day at DisneySea, then on to Shinshu: Matsumoto Castle, the Lake Suwa fireworks and a morning in Kamikochi",
     ja: "ディズニーシーで一日、そして信州へ。松本城、諏訪湖の花火、朝の上高地",
   },
   scene: "plain",
@@ -50,8 +50,8 @@ export const MATSUMOTO_2026: PlannedTrip = {
       cityId: "disneysea",
       title: { en: "A day at DisneySea", ja: "ディズニーシーで一日" },
       summary: {
-        en: "Peter Pan in Fantasy Springs first, then Toy Story Mania!, Rapunzel's Lantern Festival and the Magic Lamp Theater, with Frozen Journey saved for the evening before the bus home.",
-        ja: "朝いちばんにファンタジースプリングスでピーターパン。トイ・ストーリー・マニア！、ラプンツェルのランタンフェスティバル、マジックランプシアターを楽しみ、夜はフローズンジャーニーで締めくくってからバスで横浜へ。",
+        en: "Peter Pan in Fantasy Springs first thing in the morning. Then Toy Story Mania!, Rapunzel's Lantern Festival and the Magic Lamp Theater, with Frozen Journey to round off the night before we take the train back to Yokohama.",
+        ja: "朝いちばんにファンタジースプリングスでピーターパン。トイ・ストーリー・マニア！、ラプンツェルのランタンフェスティバル、マジックランプシアターを楽しみ、夜はフローズンジャーニーで締めくくってから電車で横浜へ。",
       },
       blocks: [
         {
@@ -163,9 +163,9 @@ export const MATSUMOTO_2026: PlannedTrip = {
     {
       date: "2026-08-15",
       cityId: "matsumoto",
-      title: { en: "A castle, then fireworks", ja: "松本城と諏訪湖の花火" },
+      title: { en: "Matsumoto Castle and the Lake Suwa fireworks", ja: "松本城と諏訪湖の花火" },
       summary: {
-        en: "The first train out of Yokohama and the Azusa into the mountains, eel at Sakuraya, Matsumoto Castle, then the whole evening by Lake Suwa for the fireworks.",
+        en: "We leave Yokohama on one of the first trains of the day and take the Azusa limited express to Shinshu. After eel at Sakuraya and Matsumoto Castle, a National Treasure, we spend the evening at the fireworks festival on the shore of Lake Suwa.",
         ja: "始発に近い電車で横浜を出て、特急あずさで信州へ。桜家のうなぎと国宝松本城を楽しんだら、夕方からは諏訪湖畔で花火大会を。",
       },
       blocks: [
@@ -262,9 +262,9 @@ export const MATSUMOTO_2026: PlannedTrip = {
     {
       date: "2026-08-16",
       cityId: "kamikochi",
-      title: { en: "Up to Kamikochi", ja: "上高地へ" },
+      title: { en: "To Kamikochi", ja: "上高地へ" },
       summary: {
-        en: "The first train and the first bus up to Kamikochi, two hours along the Azusa River to Myōjin Pond and back, Yohashira Shrine on the way through Matsumoto, then home to Yokohama for gyūnabe at Araiya.",
+        en: "The first train and bus of the day to Kamikochi. We enjoy the two-hour walking course along the Azusa River to Myōjin Pond, and stop at Yohashira Shrine in Matsumoto before heading home. To finish, gyūnabe (beef hot pot) at Araiya, back in Yokohama.",
         ja: "始発の電車とバスで上高地へ。梓川沿いに明神池まで歩く2時間コースを楽しみ、松本で四柱神社に寄ってから帰路へ。最後は横浜に戻って、荒井屋で牛鍋を。",
       },
       blocks: [
