@@ -26,7 +26,7 @@ export const FUKUI_2026: PlannedTrip = {
   id: "fukui-2026",
   title: { en: "Fukui, for Two", ja: "ふたりの福井" },
   subtitle: {
-    en: "Three days along the Sea of Japan, and a dinner in Yokohama either side",
+    en: "Three days along the Sea of Japan, with dinners in Yokohama before and after",
     ja: "日本海沿いの三日間と、その前後の横浜ディナー",
   },
   scene: "fukui",
@@ -34,9 +34,9 @@ export const FUKUI_2026: PlannedTrip = {
     {
       date: "2026-11-20",
       cityId: "yokohama",
-      title: { en: "Pizza, the night before", ja: "出発前夜のピッツァ" },
+      title: { en: "Pizza the night before we leave", ja: "出発前夜のピッツァ" },
       summary: {
-        en: "The evening before we set off: dinner at Sisiliya in Kannai — rated very highly on Tabelog, and the wood-fired pizza looks wonderful.",
+        en: "Dinner at Sisiliya in Kannai the night before we leave. It's rated very highly on Tabelog, and the pizza from its wood-fired oven looks delicious.",
         ja: "出発前夜は関内のシシリヤで夕食。食べログの評価がとても高く、薪窯で焼くピッツァがとてもおいしそう。",
       },
       blocks: [
@@ -56,7 +56,7 @@ export const FUKUI_2026: PlannedTrip = {
       cityId: "tsuruga",
       title: { en: "Setting off together", ja: "ふたりで出発" },
       summary: {
-        en: "Coffee before the sun is properly up, a shinkansen west, and an afternoon under the Avenue of Metasequoias in full autumn colour — then a quiet hot spring evening in Tsuruga.",
+        en: "The day starts with coffee before dawn. We take the shinkansen west and walk the Avenue of Metasequoias in its autumn colours. After a visit to Kehi-jingu Shrine, we take it easy at the hot spring in Tsuruga.",
         ja: "夜明け前のコーヒーから始まる一日。新幹線で西へ向かい、紅葉に染まるメタセコイア並木を歩きます。氣比神宮を訪ねたあとは、敦賀の温泉でゆっくりと。",
       },
       blocks: [
@@ -174,9 +174,9 @@ export const FUKUI_2026: PlannedTrip = {
     {
       date: "2026-11-22",
       cityId: "fukui",
-      title: { en: "Crab, and a long lunch", ja: "かにまつりの一日" },
+      title: { en: "A day at the crab festival", ja: "かにまつりの一日" },
       summary: {
-        en: "A whole afternoon to ourselves at the Echizen Crab Festival by the sea, and a seafood dinner at Uoshin to end it.",
+        en: "Off to the Echizen Crab Festival, held by the sea at Roadside Station Echizen. The whole afternoon is time for the two of us, and we finish the day with seafood at Uoshin.",
         ja: "海沿いの道の駅越前で開かれる越前かにまつりへ。午後はまるごとふたりの時間。締めくくりは魚心の海鮮料理。",
       },
       blocks: [
@@ -225,7 +225,7 @@ export const FUKUI_2026: PlannedTrip = {
           start: "11:17",
           end: "15:44",
           type: "activity",
-          title: { en: "Fukui Crab Festival", ja: "越前かにまつり" },
+          title: { en: "Echizen Crab Festival", ja: "越前かにまつり" },
           location: { en: "Roadside Station Echizen", ja: "道の駅越前" },
           map: "https://maps.app.goo.gl/7eH8sETNF1oP9TnE8",
         },
@@ -265,9 +265,9 @@ export const FUKUI_2026: PlannedTrip = {
     {
       date: "2026-11-23",
       cityId: "fukui",
-      title: { en: "Ruins, a temple, then home", ja: "一乗谷と永平寺、そして帰り道" },
+      title: { en: "Ichijōdani and Eiheiji, then the way home", ja: "一乗谷と永平寺、そして帰り道" },
       summary: {
-        en: "An early morning among the ruins of the Asakura clan's town at Ichijōdani, the cedars and halls of Eiheiji, then a slow ride back east and dinner in Yokohama before we say goodnight.",
+        en: "We walk the Ichijōdani Asakura Clan Ruins from early in the morning, then visit Daihonzan Eiheiji, a temple surrounded by cedars. In the afternoon we make our way slowly back east, and have dinner in Yokohama.",
         ja: "朝早くから一乗谷朝倉氏遺跡を歩き、杉木立に囲まれた大本山永平寺へ。午後はゆっくりと東へ戻り、横浜で夕食を。",
       },
       blocks: [
@@ -403,9 +403,9 @@ export const FUKUI_2026: PlannedTrip = {
     {
       date: "2026-11-24",
       cityId: "yokohama",
-      title: { en: "Forty-six floors up", ja: "46階の夜景ディナー" },
+      title: { en: "Dinner and a night view on the 46th floor", ja: "46階の夜景ディナー" },
       summary: {
-        en: "One more evening once we're home: dinner on the 46th floor of The Tower Yokohama Kitanaka, with a night view and atmosphere that are hard to beat — and a dress to look forward to.",
+        en: "One more evening after the trip: dinner on the 46th floor of The Tower Yokohama Kitanaka, with the best night view and atmosphere. Looking forward to the dress, too.",
         ja: "旅のあとにもうひと晩。ザ・タワー横浜北仲の46階で、最高の夜景と雰囲気のなかディナー。ドレス姿も楽しみ。",
       },
       blocks: [
