@@ -75,6 +75,27 @@ export const CITIES: Record<string, City> = {
     lon: 140.39,
     timeZone: "Asia/Tokyo",
   },
+  hanamaki: {
+    id: "hanamaki",
+    name: { en: "Hanamaki", ja: "花巻" },
+    lat: 39.3932,
+    lon: 141.1107,
+    timeZone: "Asia/Tokyo",
+  },
+  hiraizumi: {
+    id: "hiraizumi",
+    name: { en: "Hiraizumi", ja: "平泉" },
+    lat: 39.0009,
+    lon: 141.1021,
+    timeZone: "Asia/Tokyo",
+  },
+  koiwai: {
+    id: "koiwai",
+    name: { en: "Koiwai Farm", ja: "小岩井農場" },
+    lat: 39.7528,
+    lon: 141.0191,
+    timeZone: "Asia/Tokyo",
+  },
   "kuala-lumpur": {
     id: "kuala-lumpur",
     name: { en: "Kuala Lumpur", ja: "クアラルンプール" },

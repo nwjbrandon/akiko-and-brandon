@@ -3,6 +3,7 @@ import { daysBetween } from "@/lib/date"
 import { getCity } from "./cities"
 import { FIRST_DATE_2026 } from "./trips/first-date-2026"
 import { FUKUI_2026 } from "./trips/fukui-2026"
+import { IWATE_2027 } from "./trips/iwate-2027"
 import { MALAYSIA_SINGAPORE_2027 } from "./trips/malaysia-singapore-2027"
 import { MATSUMOTO_2026 } from "./trips/matsumoto-2026"
 import { YAMAGATA_2027 } from "./trips/yamagata-2027"
@@ -15,6 +16,7 @@ export const TRIPS: Trip[] = [
   FUKUI_2026,
   YAMAGATA_2027,
   MALAYSIA_SINGAPORE_2027,
+  IWATE_2027,
 ].sort((a, b) => tripStart(a).localeCompare(tripStart(b)))
 
 /** Whether the trip's days are written, as opposed to only its dates and places. */

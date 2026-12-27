@@ -65,6 +65,17 @@ export const PLACES: Record<string, Coordinates> = {
   "https://maps.app.goo.gl/B6LbuVoXQB3UpVkU7": [35.44356, 139.64621], // Futairou, Yokohama Chinatown
   [mapsSearch("米沢牛登起波 山形店")]: [38.24905, 140.33010], // by Yamagata Station East Exit
 
+  // Iwate. From addresses and OpenStreetMap, so some are approximate.
+  [mapsSearch("新花巻駅")]: [39.40600, 141.17361],
+  [mapsSearch("ホテルグランシェール花巻")]: [39.39258, 141.11164],
+  [mapsSearch("やぶ屋 花巻総本店 花巻市吹張町7-17")]: [39.38772, 141.11479],
+  [mapsSearch("源喜屋 花巻本店 花巻市花城町12-14")]: [39.38722, 141.11652],
+  [mapsSearch("中尊寺")]: [39.00094, 141.10207],
+  [mapsSearch("牛匠おがた 奥州市前沢向田1-22")]: [39.04811, 141.13001],
+  [mapsSearch("猊鼻渓舟下り 一関市東山町長坂")]: [38.98708, 141.25803],
+  [mapsSearch("台温泉 ホテル三右ェ門 花巻市台2-45")]: [39.45381, 141.05167],
+  [mapsSearch("小岩井農場まきば園")]: [39.75279, 141.01907],
+
   // Kuala Lumpur
   [mapsSearch("KLIA Terminal 2")]: [2.74285, 101.68642],
   [mapsSearch("ibis Kuala Lumpur City Centre")]: [3.16322, 101.71455],
