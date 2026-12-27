@@ -13,6 +13,9 @@ Itineraries for our trips, day by day:
   Universal Studios, the Night Safari and Marina Bay in Singapore.
 - **Yamagata, for Two**, 19–24 February 2027: a night tour of Ginzan Onsen from
   Tendo, a snowshoe trek to the frozen falls at Zao, and dinners in Yokohama.
+- **Iwate, for Two**, 21–26 May 2027: three days driving around Hanamaki,
+  Chūson-ji, the Geibikei gorge and Koiwai Farm, with dinners in Yokohama either
+  side.
 
 Built with React 19, TypeScript, Vite and Tailwind CSS v4.
 
@@ -86,6 +89,9 @@ order; the first and last days are the trip's dates.
   planned in October 2026 around the flights, hotels and train already booked.
   Opening hours, prices and routes were checked then; the comment at the top of
   the file lists what to re-check the week before.
+- [`iwate-2027.ts`](src/data/trips/iwate-2027.ts): planned in December 2026
+  around the two hotels. The comment at the top of the file lists what is still
+  to settle, including where the strawberry picking and fishing are.
 
 Each day has a `summary`, a `cityId` (the place in
 [`src/data/cities.ts`](src/data/cities.ts) its weather forecast comes from, and
