@@ -2,13 +2,14 @@ import type { PlannedTrip } from "../types"
 import { CHECK_OUT, DINNER, LUNCH, MEET_AT_DOUTOR, SIGHTSEEING, mapsSearch } from "./shared"
 
 // Planned in December 2026 around the two hotels. Still to settle:
-// - Where the strawberry picking and the fishing are on 5/22: the places have
-//   been chosen but are not written here yet, so neither has a location, a map
-//   or a drive to it, and their times are guesses.
-//   Late May is the end of the strawberry season: check it is still open.
+// - Strawberry picking or fishing on the afternoon of 5/22: which one, and
+//   where. The places have been chosen but are not written here yet, so there is
+//   no location, map or drive to it, and the time is a guess. Late May is the
+//   end of the strawberry season, and some farms take their last visitors around
+//   14:20: check both.
 // - The restaurants for the Yokohama dinners on 5/21, 5/25 and 5/26. The
 //   19:00 starts are assumed, as on the earlier trips.
-// - The trains (Hayabusa 101 out, Hayabusa 110 home) are from the autumn 2026
+// - The trains (Yamabiko 53 out, Hayabusa 110 home) are from the late 2026
 //   timetable. Check them once May 2027's is out. The local trains between
 //   Yokohama and Tokyo are estimates.
 // - The rental car is not booked. Toyota Rent a Car at Shin-Hanamaki Station's
@@ -66,46 +67,40 @@ export const IWATE_2027: PlannedTrip = {
     {
       date: "2027-05-22",
       cityId: "hanamaki",
-      title: { en: "Strawberry picking and wanko soba", ja: "いちご狩りとわんこそば" },
+      title: { en: "Wanko soba and Hakkinton pork", ja: "わんこそばと白金豚" },
       summary: {
-        en: "We take the morning shinkansen to Iwate and set off by car from Shin-Hanamaki. After strawberry picking, we take on wanko soba at Yabuya, and spend the afternoon fishing. Dinner is Hakkinton, Hanamaki's own pork.",
-        ja: "朝の新幹線で岩手へ向かい、新花巻からは車で出発。いちご狩りのあとは、やぶ屋でわんこそばに挑戦し、午後はのんびり釣りを楽しみます。夕食は花巻のブランド豚、白金豚を。",
+        en: "We take the morning shinkansen to Iwate and set off by car from Shin-Hanamaki. For lunch we take on wanko soba at Yabuya, and in the afternoon we enjoy strawberry picking or fishing. Dinner is Hakkinton, Hanamaki's own pork.",
+        ja: "朝の新幹線で岩手へ向かい、新花巻からは車で出発。お昼はやぶ屋でわんこそばに挑戦し、午後はいちご狩りか釣りを楽しみます。夕食は花巻のブランド豚、白金豚を。",
       },
       blocks: [
         {
-          start: "06:15",
-          end: "06:30",
+          start: "07:35",
+          end: "07:50",
           type: "meeting",
           ...MEET_AT_DOUTOR,
         },
         {
-          start: "06:30",
-          end: "09:51",
+          start: "07:50",
+          end: "11:53",
           type: "commute",
           hop: true,
           title: { en: "Yokohama Station → Shin-Hanamaki Station", ja: "横浜駅 → 新花巻駅" },
           note: {
-            en: "Yokohama Station → Tokyo Station (JR Tokaido Line) → Shin-Hanamaki Station (Tohoku Shinkansen, Hayabusa 101)",
-            ja: "横浜駅 → 東京駅（JR東海道線）→ 新花巻駅（東北新幹線 はやぶさ101号）",
+            en: "Yokohama Station → Tokyo Station (JR Tokaido Line) → Shin-Hanamaki Station (Tohoku Shinkansen, Yamabiko 53)",
+            ja: "横浜駅 → 東京駅（JR東海道線）→ 新花巻駅（東北新幹線 やまびこ53号）",
           },
         },
         {
-          start: "09:51",
-          end: "10:30",
+          start: "11:53",
+          end: "12:30",
           type: "logistics",
           title: { en: "Pick up rental car", ja: "レンタカーを借りる" },
           location: SHIN_HANAMAKI,
           map: SHIN_HANAMAKI_MAP,
         },
         {
-          start: "11:00",
-          end: "12:00",
-          type: "activity",
-          title: { en: "Strawberry picking", ja: "いちご狩り" },
-        },
-        {
-          start: "12:30",
-          end: "13:45",
+          start: "12:45",
+          end: "14:00",
           type: "meal",
           title: LUNCH,
           location: { en: "Yabuya Hanamaki Main Store", ja: "やぶ屋 花巻総本店" },
@@ -116,7 +111,7 @@ export const IWATE_2027: PlannedTrip = {
           start: "14:15",
           end: "16:15",
           type: "activity",
-          title: { en: "Fishing", ja: "釣り" },
+          title: { en: "Strawberry picking or fishing", ja: "いちご狩りか釣り" },
         },
         {
           start: "16:45",
